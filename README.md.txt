@@ -1,0 +1,2 @@
+# STM32 DAC-ADC Nyquist Deneyi
+Aliasing ölçülmek istenen sinyal frekansının örnekleme frekansının yarısından az olmaması durumunda ortaya çıkan ve ölçülmek istenen sinyalin olduğundan farklı bir frekansta görünmesi durumuna verilen isimdir.
