@@ -3,6 +3,7 @@ Aliasing ölçülmek istenen sinyal frekansının örnekleme frekansının yarı
 
 Karşılaştığım sorunlar:
 Program kurulmuş olmasına rağmen ek dosyaların olmaması. Proje dosyamda core, drivers dosyalarımı bulamadımı fark ettim. Firmware package name and version kısmından ai yardımı ile gerekli versiyonu indirdim.
+Satırları yanlış işaret çiftinin arasına yazdım, kod üretilince silindi.
 
 Kod bloğuna yazdığım:
 HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
